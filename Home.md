@@ -7,5 +7,4 @@ Garrett Brenner Gbrenne1@my.westga.edu
 
 [User.Stories-InfoMgmtProject.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12502084/User.Stories-InfoMgmtProject.pdf)
 
-
 [User Stories-InfoMgmtProject.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12502085/User.Stories-InfoMgmtProject.pdf)
