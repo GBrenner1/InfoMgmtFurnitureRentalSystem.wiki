@@ -6,6 +6,7 @@ Garrett Brenner Gbrenne1@my.westga.edu
 
 [iteration1DB-BrysonFrederick-GarrettBrenner.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705129/iteration1DB-BrysonFrederick-GarrettBrenner.pdf)
 
-[InfoMgmtProject-ProductBacklog.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705118/InfoMgmtProject-ProductBacklog.pdf)
+[InfoMgmtProject-ProductBacklog.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705138/InfoMgmtProject-ProductBacklog.pdf)
+
 
 
