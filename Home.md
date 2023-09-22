@@ -4,8 +4,7 @@ The purpose of this project is to store information for a furniture rental compa
 Bryson Frederick bfreder1@my.westga.edu
 Garrett Brenner Gbrenne1@my.westga.edu 
 
-
-[iteration2DB-BrysonFrederick-GarrettBrenner.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705128/iteration2DB-BrysonFrederick-GarrettBrenner.pdf)
+[iteration1DB-BrysonFrederick-GarrettBrenner.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705129/iteration1DB-BrysonFrederick-GarrettBrenner.pdf)
 
 [InfoMgmtProject-ProductBacklog.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705118/InfoMgmtProject-ProductBacklog.pdf)
 
