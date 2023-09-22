@@ -5,7 +5,7 @@ Bryson Frederick bfreder1@my.westga.edu
 Garrett Brenner Gbrenne1@my.westga.edu 
 
 
-[User Stories-InfoMgmtProject.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705090/User.Stories-InfoMgmtProject.pdf)
+[iteration2DB-BrysonFrederick-GarrettBrenner.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705128/iteration2DB-BrysonFrederick-GarrettBrenner.pdf)
 
 [InfoMgmtProject-ProductBacklog.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705118/InfoMgmtProject-ProductBacklog.pdf)
 
