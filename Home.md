@@ -8,5 +8,4 @@ Garrett Brenner Gbrenne1@my.westga.edu
 
 [InfoMgmtProject-ProductBacklog.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12705138/InfoMgmtProject-ProductBacklog.pdf)
 
-
-
+[InfoMgmtProject-ProductBacklogIteration2.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/12911556/InfoMgmtProject-ProductBacklog.-.Sheet1.pdf)
