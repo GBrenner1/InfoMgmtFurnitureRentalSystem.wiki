@@ -2,4 +2,4 @@ This is the page to describe the third iteration of the InfoMgmtFurnitureRentalS
 
 Bryson Frederick [bfreder1@my.westga.edu](mailto:bfreder1@my.westga.edu) Garrett Brenner [Gbrenne1@my.westga.edu](mailto:Gbrenne1@my.westga.edu)
 
-[Iteration 3 Time Estimates.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/13199997/Iteration.3.Time.Estimates.pdf)
+[Iteration 3 Time Estimates.pdf](https://github.com/GBrenner1/InfoMgmtFurnitureRentalSystem/files/13200012/Iteration.3.Time.Estimates.pdf)
